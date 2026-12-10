@@ -52,6 +52,7 @@ CONTROLS (gameplay)
      (option "Left grip is just LB" / [Controls] LeftGripIsJustLB: left grip = LB while held, no d-pad)
      
   Left grip HELD + right stick = move the play HUD up / down, bigger / smaller (saved)
+  "also to rotate held items"
   
   Stick clicks = L3 / R3   Both stick clicks = re-centre (hold 1.2 s = VR settings menu)
   
